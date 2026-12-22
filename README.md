@@ -16,7 +16,7 @@ mkdir -p $$HOME/.local/bin
 cp kubectl-peek $HOME/.local/bin
 ```
 ### Building
-peek is written in Rust, so you'll need to grab a [Rust installation](https://www.rust-lang.org/) in order to compile it. peek compiles with Rust 1.81.0 (stable) or newer.
+peek is written in Rust, so you'll need to grab a [Rust installation](https://www.rust-lang.org/) in order to compile it. peek compiles with Rust 1.100.1 (stable) or newer.
 ```shell
 git clone https://github.com/cicingik/peek.git
 cd peek
